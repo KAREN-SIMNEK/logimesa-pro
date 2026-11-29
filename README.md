@@ -26,5 +26,5 @@ El detalle de cada historia está en [docs/historias-de-usuario.md](docs/histori
 - [x] **HU-01** Calcular el total del pedido
 - [x] **HU-02** Cambiar el estado del pedido
 - [x] **HU-03** Buscar y filtrar pedidos
-- [ ] **HU-04** Guardar los pedidos en el navegador
+- [x] **HU-04** Guardar los pedidos en el navegador
 - [ ] **HU-05** Resumen de ventas del día
