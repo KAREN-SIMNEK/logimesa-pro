@@ -108,3 +108,8 @@ footer { text-align: center; color: var(--suave); padding: 20px; font-size: 0.85
 .estado-2 { background: #e5dcf7; color: #5a3a99; }
 .estado-3 { background: #d7efdf; color: var(--ok); }
 .btn-estado { width: auto; margin-top: 0; }
+
+/* HU-03 Filtros */
+.filtros { display: flex; gap: 16px; align-items: flex-end; flex-wrap: wrap; margin-bottom: 16px; padding: 14px 20px; }
+.filtros label { display: flex; flex-direction: column; gap: 4px; font-weight: 600; font-size: 0.9rem; }
+.filtros input { width: 110px; }
