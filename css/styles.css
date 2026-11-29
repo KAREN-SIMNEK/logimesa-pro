@@ -100,3 +100,11 @@ footer { text-align: center; color: var(--suave); padding: 20px; font-size: 0.85
 .totales dt { color: var(--suave); }
 .totales dd { margin: 0; text-align: right; }
 .totales .total { color: var(--texto); font-weight: 700; font-size: 1.05rem; }
+
+/* HU-02 Estados del pedido */
+.estado { align-self: flex-start; font-size: 0.8rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; }
+.estado-0 { background: #fde8c8; color: #8a5300; }
+.estado-1 { background: #dbe8fb; color: #1d4f91; }
+.estado-2 { background: #e5dcf7; color: #5a3a99; }
+.estado-3 { background: #d7efdf; color: var(--ok); }
+.btn-estado { width: auto; margin-top: 0; }
