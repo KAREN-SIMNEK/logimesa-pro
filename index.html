@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LogiMesa Pro · Gestión de pedidos</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="barra">
+    <h1>LogiMesa Pro</h1>
+    <p>Gestión de pedidos para restaurantes</p>
+  </header>
+
+  <main>
+    <form id="form-pedido" class="card">
+      <h2>Nuevo pedido</h2>
+      <label class="campo" for="mesa">Mesa</label>
+      <select id="mesa"></select>
+      <label class="campo">Productos</label>
+      <div id="productos"></div>
+      <button type="submit" class="btn-pri">Registrar pedido</button>
+      <p id="aviso" class="aviso"></p>
+    </form>
+
+    <section>
+      <div id="herramientas"></div>
+      <div class="lista-cab">
+        <h2>Pedidos</h2>
+        <span id="contador"></span>
+      </div>
+      <div id="lista-pedidos"></div>
+    </section>
+  </main>
+
+  <footer>LogiMesa Pro · Proyecto académico · Mantenimiento de Software · IBERO</footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

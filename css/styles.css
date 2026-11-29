@@ -1,0 +1,96 @@
+/* LogiMesa Pro - estilos generales */
+:root {
+  --primario: #b5522b;
+  --primario-osc: #8e3d1e;
+  --fondo: #f7f3ee;
+  --tarjeta: #ffffff;
+  --texto: #2e2a27;
+  --suave: #7b736c;
+  --borde: #e6dfd6;
+  --ok: #2f7d4f;
+  --error: #b3261e;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+}
+.barra {
+  background: var(--primario);
+  color: #fff;
+  padding: 18px 32px;
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+}
+.barra h1 { margin: 0; font-size: 1.6rem; letter-spacing: 0.5px; }
+.barra p { margin: 0; opacity: 0.85; }
+main {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 24px;
+  padding: 24px 32px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+.card {
+  background: var(--tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  padding: 20px;
+}
+h2 { margin: 0 0 14px; font-size: 1.2rem; }
+label.campo { display: block; font-weight: 600; margin-bottom: 6px; }
+select, input[type="number"], input[type="text"] {
+  font: inherit;
+  padding: 7px 10px;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  background: #fff;
+}
+#mesa { width: 100%; margin-bottom: 16px; }
+.producto {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 7px 0;
+  border-bottom: 1px dashed var(--borde);
+}
+.producto-nombre small { display: block; color: var(--suave); }
+.producto input { width: 70px; text-align: center; }
+button {
+  font: inherit;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 9px 16px;
+}
+.btn-pri { background: var(--primario); color: #fff; width: 100%; margin-top: 16px; font-weight: 600; }
+.btn-pri:hover { background: var(--primario-osc); }
+.btn-sec { background: #efe8df; color: var(--texto); }
+.btn-sec:hover { background: #e4d9cc; }
+.aviso { margin: 12px 0 0; font-size: 0.95rem; }
+.aviso.ok { color: var(--ok); }
+.aviso.error { color: var(--error); }
+.lista-cab { display: flex; justify-content: space-between; align-items: baseline; }
+#contador { color: var(--suave); }
+#lista-pedidos { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+.pedido {
+  background: var(--tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.pedido-cab { display: flex; justify-content: space-between; align-items: baseline; }
+.pedido-cab h3 { margin: 0; font-size: 1.05rem; }
+.hora { color: var(--suave); font-size: 0.9rem; }
+.pedido-items { list-style: none; margin: 0; padding: 0; }
+.pedido-items li { display: flex; justify-content: space-between; padding: 3px 0; }
+.pedido-acciones { display: flex; gap: 8px; justify-content: flex-end; margin-top: auto; }
+.vacio { color: var(--suave); }
+footer { text-align: center; color: var(--suave); padding: 20px; font-size: 0.85rem; }

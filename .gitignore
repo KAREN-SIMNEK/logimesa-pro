@@ -1,0 +1,17 @@
+# Archivos que Git no debe versionar
+# Dependencias y compilados
+node_modules/
+dist/
+
+# Configuración local del editor y del sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Registros y archivos temporales
+*.log
+*.tmp
+
+# Notas personales que no hacen parte del proyecto
+notas-privadas.txt
