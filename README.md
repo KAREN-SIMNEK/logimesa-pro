@@ -23,7 +23,7 @@ docs/               Historias de usuario
 
 El detalle de cada historia está en [docs/historias-de-usuario.md](docs/historias-de-usuario.md).
 
-- [ ] **HU-01** Calcular el total del pedido
+- [x] **HU-01** Calcular el total del pedido
 - [ ] **HU-02** Cambiar el estado del pedido
 - [ ] **HU-03** Buscar y filtrar pedidos
 - [ ] **HU-04** Guardar los pedidos en el navegador

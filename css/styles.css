@@ -94,3 +94,9 @@ button {
 .pedido-acciones { display: flex; gap: 8px; justify-content: flex-end; margin-top: auto; }
 .vacio { color: var(--suave); }
 footer { text-align: center; color: var(--suave); padding: 20px; font-size: 0.85rem; }
+
+/* HU-01 Totales del pedido */
+.totales { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; margin: 6px 0 0; padding-top: 8px; border-top: 1px solid var(--borde); }
+.totales dt { color: var(--suave); }
+.totales dd { margin: 0; text-align: right; }
+.totales .total { color: var(--texto); font-weight: 700; font-size: 1.05rem; }
